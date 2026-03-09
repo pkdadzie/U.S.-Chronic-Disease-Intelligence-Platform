@@ -19,7 +19,6 @@
 - [Data Architecture](#-data-architecture)
 - [DAX Measures](#-dax-measures)
 - [Data Source](#-data-source)
-- [Project Structure](#-project-structure)
 - [Methodology Notes](#-methodology-notes)
 - [License](#-license)
 - [Contact](#-contact)
